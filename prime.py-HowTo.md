@@ -1,5 +1,5 @@
-#prime.py for Cisco Prime API V2
-##howto use this program
+# prime.py for Cisco Prime API V2
+## howto use this program
 - On your Cisco prime server you need to setup a user:
 Administration -> users, roles, AAA -> users and create a user, asign to NBI Read group.
 - Open the code and change the following lines
